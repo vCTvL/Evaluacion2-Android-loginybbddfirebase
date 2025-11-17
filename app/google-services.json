@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626665822532",
+    "project_id": "loginybbddfirebase",
+    "storage_bucket": "loginybbddfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626665822532:android:45293c8dce53000a49df11",
+        "android_client_info": {
+          "package_name": "com.example.loginybbddfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKciAWhrH8GDIeegbDWAReL2rRrn6zJkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
